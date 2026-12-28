@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jacob Miller - Games</title>
+    <link rel="icon" type="image/x-icon" href="images/gsb_front_transparent_square.png">
+    <!-- The style.css file allows you to change the look of your web pages.
+         If you include the next line in all your web pages, they will all share the same look.
+         This makes it easier to make new pages for your site. -->
+    <link href="info.css" rel="stylesheet" type="text/css" media="all">
+  </head>
+  <body>
+  <!-- IMPORTANT NOTE:
+  Whenever you get the chance, start combining these info pages with 
+  a "main" page for each game.
+  This site will look a lot more organized if the visitor only has to
+  click on the title/cover for each game, and is then taken to
+  a page with itch links alongside the additional info if they scroll down further. -->
+    <h2>float(Improved GMS2 Version)</h2>
+    
+    <p>Itch.io link: <a href="https://greenscarybutterfly.itch.io/float-again-but-slightly-better-than-the-last-version" target="_blank">
+    https://greenscarybutterfly.itch.io/float-again-but-slightly-better-than-the-last-version</a><br>
+    Engine used: GameMaker Studio 2<br>
+    First published: August 26th, 2024<br></p>
+    
+    <p><strong>Brief Review:</strong><br>
+    A significant improvement over the original version. <br>
+    It helped me practice creating and importing art assets, while also getting me far more acquainted with GMS2. <br>
+    However it is still relatively small in scale, and leaves a lot of room for improvement.</p>
+    
+    <a><img src="images/float-imp-pic1.png" alt="A screenshot from the game 'float'" style="width:25em;"></a>
+    <a><img src="images/float-imp-pic4.png" alt="A screenshot from the game 'float'" style="width:40em;"></a>
+    
+    <br>
+    
+    <h3>~Additional Info~</h3>
+    
+    <h4>On the Game's Overall Design:</h4>
+    
+    <p>This project (or at least project extension) was created during summer 2024, <br>
+    and was the first game I made without any strict time constraints.<br>
+    "float" was a game I had wanted to make for a while, <br>
+    so I used the ample time I had to start fleshing out some ideas I had for it.<br>
+    Since I had most of the movement already set up from the jam version of the game, <br>
+    I focused mostly on improving sprites, level design, and enemy design.<br>
+    Working on this project helped me get a lot more comfortable making and importing my own game art.<br>
+    Though my artistic skills were...limited...when I made this game, I tried to keep a consistent "feel" across each of the art assets.<br>
+    I also wanted to create at least one full level for this demo, <br>
+    so I had to make a lot of different rooms for players to traverse in a way that would ease them into the game's mechanics.<br>
+    In an action-platformer like this one, I also needed enemies, and the occasional boss, for each part of the level.<br>
+    I ended up making 4 different enemy types for this game: <br>
+    the normal eye enemy from the original, a turret, an enemy that charges at the player, and a boss.<br>
+    I found that I could tweak the original enemy's movement in a lot of ways to spice up encounters with it, 
+    but the boss was still my favorite to design.<br>
+    Boss fights have always been one of my favorite parts of games, regardless of whether I'm making them or playing them.<br>
+    The boss in this version of "float" was one of my first attempts at actually making one, 
+    and I kept it pretty simple, but I still had a lot of fun with it!<br>
+    The boss's code was made up mostly of nested switch cases and an egregious amount of "alarms" (GMS2's version of timers).<br>
+    Essentially, the boss would wait for a specified amount of "cooldown" time before doing an attack, <br>
+    and then would choose a random number and start all the alarms tied to one of the attack patterns,
+    and would reset its cooldown afterwards in accordance with the length of the attack. <br>
+    I later learned that doing this with a state machine would've been far more reasonable, but I didn't know what those were yet. <br>
+    Regardless, the boss turned out decent and so did the rest of the game. <br>
+    I'm pretty proud of what I managed to make for this game, but I'd like to revisit, revamp, and finish this game at some point, <br>
+    so stay tuned!!</p>
+    
+    <br><br>
+    
+    <h4>Fun Facts and Other Ephemera:</h4>
+    
+    <p>The code for this game's boss was partially reused for the fights in "THE BOMB". <br>
+    The easiest way to identify this is to see how attack patterns can get spammed in both games because I never added bad luck protection. <br>
+    I made the sprite animations for this game in the free version of Ibis Paint X without any animation assist settings on <br>
+    (I didn't know Ibis Paint had any until after I was done). <br>
+    Because of this slight oversight, I usually had to make the sprite sheet from scratch, eyeball it, <br>
+    and then upload it to Gamemaker and make sure it looked right. <br>
+    This is what we in the business call: "an intentional stylistic choice made during the creative process". <br>
+    In the game's endless mode, a boss will occasionally spawn in to provide an additional challenge besides the two main enemies.<br>
+    When the boss is killed, it spawns in the text that normally shows up <br>
+    at the end of the normal boss fight level telling you how to quit to the main menu. <br>
+    This was likely an easy bug to fix, even just checking which room the boss was in before they died would do the trick,
+    but I decided to leave it in because it was funny.
+    </p>
+    <br><br>
+    
+    <h4>Plans for the Future (in Relation to this Game):</h4>
+    
+    <p>Believe it or not, "float" is a game that I still have a lot of plans for. <br>
+    I'm planning to make it into one of my first "big" games <br>
+    ("big" as in a much longer and complex experience compared to my other projects). <br>
+    However, the final product, or even its demo, will most likely be far different from this one. <br>
+    For example, I've already started importing the game's assets into Godot and revamping its mechanics. <br>
+    Its mostly just a project I'm working on in the background for the time being, but I'll provide a little more info on my vision for it. <br>
+    The godot version of this game is going to have much smoother player movement (including acceleration, momentum, and speed tech). <br>
+    This version will also have improved sprites, which will be animated normally this time, and hopefully closer to my vision for the game's style. <br>
+    As implied by the GMS2 version of the game, the new version will have two short levels per "world", followed by a boss fight. <br>
+    I'd like for the final product's demo to be the entirety of World 1 (instead of just the first level and boss), <br>
+    and I'd like the full game to be 6 worlds, which, as you can imagine, will take quite a while. <br>
+    Since the game is still in the VERY early stages of development, I probably wont be giving many updates on its progress for a while. <br>
+    In the future, I'd like to start some sort of dev log for the game, 
+    so, if you're interested in following this game's development, keep an eye on this website! <br>
+    I have a pretty clear vision for what I'd like to do with this game. <br>
+    Even if it takes a while, hopefully I can realize it one day!
+    </p>
+    
+    <br>
+    
+    <p>For business inquiries, contact [[[ <strong>jjm106wood@gmail.com</strong> ]]]</p>
+    <p>Click on the Butterfly below to return to the main page</p>
+    
+
+    <!--<img src="/neocities.png">-->
+    <a href="index.html"><img id = "butterfly" src="images/gsb_front_transparent_square.png" 
+    alt="Picture of a green butterfly with eyes on its wings"></a>
+  </body>
+</html>
